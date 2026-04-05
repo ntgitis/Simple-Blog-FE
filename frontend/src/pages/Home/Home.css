@@ -1,0 +1,49 @@
+@import '../../assets/styles/variables.css';
+
+.home-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.home-container h1 {
+  color: var(--primary-color);
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.home-container p {
+  color: #666;
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+.home-content {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+
+.home-content h2 {
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.home-content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.home-content li {
+  padding: 10px 0;
+  font-size: 16px;
+  color: #333;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.home-content li:last-child {
+  border-bottom: none;
+}

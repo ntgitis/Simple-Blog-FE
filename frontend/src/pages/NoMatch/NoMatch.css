@@ -1,0 +1,53 @@
+@import '../../assets/styles/variables.css';
+
+.nomatch-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  padding: 20px;
+}
+
+.nomatch-content {
+  text-align: center;
+  background: var(--white);
+  padding: 60px 40px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  max-width: 400px;
+}
+
+.error-code {
+  font-size: 84px;
+  color: var(--primary-color);
+  margin: 0;
+  font-weight: bold;
+}
+
+.nomatch-content h2 {
+  color: var(--primary-color);
+  font-size: 32px;
+  margin: 20px 0 15px 0;
+}
+
+.nomatch-content p {
+  color: #666;
+  font-size: 16px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.home-link {
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 12px 30px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.home-link:hover {
+  background-color: var(--secondary-color);
+}

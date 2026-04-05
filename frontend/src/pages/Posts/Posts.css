@@ -1,0 +1,76 @@
+@import '../../assets/styles/variables.css';
+
+.posts-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.posts-page h2 {
+  color: var(--primary-color);
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.posts-list {
+  list-style: none;
+  padding: 0;
+}
+
+.post-item {
+  background: var(--white);
+  margin-bottom: 20px;
+  padding: 0;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.post-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.post-item a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  padding: 20px;
+}
+
+.post-item h3 {
+  color: var(--primary-color);
+  margin-bottom: 10px;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.post-item:hover h3 {
+  color: var(--hover-color);
+}
+
+.post-item p {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 16px;
+}
+
+.error {
+  color: var(--error-color);
+}
+
+.no-posts {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 16px;
+  color: #999;
+}
